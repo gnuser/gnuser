@@ -1,10 +1,5 @@
 [
   {
-    "month": "2026-01",
-    "commits": 0,
-    "prs": 0
-  },
-  {
     "month": "2026-02",
     "commits": 0,
     "prs": 0
@@ -57,6 +52,11 @@
   {
     "month": "2026-12",
     "commits": 25,
+    "prs": 0
+  },
+  {
+    "month": "2027-01",
+    "commits": 1,
     "prs": 0
   }
 ]
